@@ -11,7 +11,7 @@ privados, arquivos de cofre, logs reais ou inventario do ambiente original.
 
 ## O que existe aqui
 
-- `docs/feedz-resumo.md`: resumo curto para compartilhar a ideia do projeto.
+- `docs/resumo-publico.md`: resumo curto para qualquer pessoa interessada.
 - `docs/tutorial-monte-em-casa.md`: passo a passo para montar uma versao local.
 - `docs/arquitetura.md`: desenho logico das camadas do sistema.
 - `docs/seguranca-publicacao.md`: checklist de seguranca antes de publicar.
@@ -78,4 +78,3 @@ cofre, gerenciador de segredos ou variaveis do ambiente.
 
 Esta e uma versao publica de referencia. Ela e menor que o sistema privado real
 por decisao de seguranca.
-

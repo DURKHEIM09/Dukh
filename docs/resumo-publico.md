@@ -1,7 +1,8 @@
 # Sistema Multi-Agente Autonomo com IA - Versao publica
 
 Este projeto e uma versao publica e sanitizada de um laboratorio multi-agente
-com IA.
+com IA. Ele foi escrito para qualquer pessoa interessada em estudar, adaptar ou
+montar uma versao propria em casa.
 
 A ideia e montar um ecossistema onde agentes inteligentes possam apoiar tarefas
 tecnicas e administrativas com controle humano, usando:
@@ -14,9 +15,9 @@ tecnicas e administrativas com controle humano, usando:
 - memoria e documentacao de procedimentos;
 - backend para status, eventos, tarefas e aprovacoes.
 
-O objetivo nao e publicar dados de uma infraestrutura real. O objetivo e mostrar
-como estruturar uma base propria para estudo: scripts, backend, automacoes e
-boas praticas de seguranca.
+O objetivo nao e publicar dados de uma infraestrutura real nem amarrar o projeto
+a um publico fechado. O objetivo e mostrar como estruturar uma base propria para
+estudo: scripts, backend, automacoes e boas praticas de seguranca.
 
 ## Principios
 
@@ -37,4 +38,3 @@ boas praticas de seguranca.
 
 Esta versao remove IPs, dominios, credenciais, caminhos reais, nomes de maquinas
 e detalhes de hardware.
-
